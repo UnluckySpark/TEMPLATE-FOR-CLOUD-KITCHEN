@@ -1,0 +1,144 @@
+{
+  "business": {
+    "name": "CAMELLIA",
+    "tagline": "Delicious Home-Style Meals Delivered Fresh",
+    "whatsappNumber": "917209714636",
+    "email": "orders@camellia.com",
+    "address": "123 Food Street, Gourmet City, State 110001",
+    "hours": {
+      "Monday - Friday": "10:00 AM - 10:00 PM",
+      "Saturday - Sunday": "10:00 AM - 12:00 AM"
+    },
+    "description": "Experience authentic home-style cooking with fresh ingredients and traditional recipes. Order now for doorstep delivery!",
+    "socialMedia": {
+      "facebook": "https://facebook.com/camellia",
+      "instagram": "https://instagram.com/camellia"
+    }
+  },
+  "promotions": [],
+  "pricing": {
+    "taxIncluded": true,
+    "currency": "INR",
+    "minimumOrderValue": 200,
+    "currencySymbol": "₹"
+  },
+  "delivery": {
+    "homeDelivery": {
+      "enabled": true,
+      "charge": 40,
+      "freeAbove": 500,
+      "estimatedTime": "30-45 minutes",
+      "areas": [
+        "Downtown",
+        "Suburbs",
+        "East Side",
+        "West Side"
+      ]
+    },
+    "trainDelivery": {
+      "enabled": true,
+      "charge": 50,
+      "freeAbove": 600,
+      "estimatedTime": "20-30 minutes",
+      "note": "Platform delivery fee included. Available at major stations.",
+      "stations": [
+        "Central Station",
+        "Junction Station",
+        "East Terminal",
+        "West Terminal"
+      ]
+    }
+  },
+  "platforms": {
+    "zomato": {
+      "enabled": true,
+      "url": "https://www.zomato.com/your-restaurant",
+      "name": "Zomato",
+      "icon": "/zomato.png"
+    },
+    "swiggy": {
+      "enabled": true,
+      "url": "https://www.swiggy.com/your-restaurant",
+      "name": "Swiggy",
+      "icon": "/swiggy.jpeg"
+    },
+    "railRestro": {
+      "enabled": true,
+      "url": "https://www.railrestro.com/your-restaurant",
+      "name": "RailRestro",
+      "icon": "/railrestro.jpeg"
+    }
+  },
+  "polling": {
+    "menuInterval": 30,
+    "configInterval": 15,
+    "enabled": true,
+    "retryAttempts": 3,
+    "retryDelay": 5000
+  },
+  "features": {
+    "showShopStatus": true,
+    "prefetchEnabled": true,
+    "pwaEnabled": true,
+    "offlineMode": false,
+    "darkMode": false,
+    "multiLanguage": false,
+    "guestCheckout": true,
+    "orderHistory": true,
+    "loyaltyProgram": false,
+    "promoCodeEnabled": false
+  },
+  "ui": {
+    "theme": {
+      "primaryColor": "#ef4444",
+      "secondaryColor": "#10b981",
+      "accentColor": "#3b82f6"
+    },
+    "itemsPerPage": 12,
+    "showPopularSection": true,
+    "showCategoryIcons": true,
+    "enableImageZoom": true,
+    "showRatings": false,
+    "animationsEnabled": true
+  },
+  "notifications": {
+    "orderConfirmation": {
+      "enabled": true,
+      "message": "Thank you for your order! We'll confirm via WhatsApp shortly."
+    },
+    "orderUpdate": {
+      "enabled": false,
+      "method": "whatsapp"
+    },
+    "promotions": {
+      "enabled": false,
+      "frequency": "weekly"
+    }
+  },
+  "seo": {
+    "title": "CAMELLIA - CLOUD KITCHEN AND TIFFIN SERVICES",
+    "description": "Order delicious home-style meals online. Fresh ingredients, authentic recipes, fast delivery. Available on Zomato, Swiggy, and direct WhatsApp ordering.",
+    "keywords": [
+      "food delivery",
+      "home cooked meals",
+      "indian cuisine",
+      "online food order",
+      "tiffin service",
+      "cloud kitchen"
+    ],
+    "author": "CAMELLIA",
+    "ogImage": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1200"
+  },
+  "analytics": {
+    "enabled": false,
+    "googleAnalyticsId": "",
+    "plausibleDomain": "",
+    "trackingEnabled": false
+  },
+  "legal": {
+    "termsUrl": "",
+    "privacyUrl": "",
+    "refundPolicy": "No refunds after order confirmation. Contact us for issues.",
+    "deliveryPolicy": "Delivery within specified time. Delays possible during peak hours."
+  }
+}

@@ -1,0 +1,386 @@
+{
+  "business": {
+    "name": "Camellia Cloud Kitchen And Tiffin Services",
+    "tagline": "Delicious Home-Style Meals Delivered Fresh",
+    "whatsappNumber": "919006788753",
+    "email": "camellia.noreply@gmail.com",
+    "address": "GANDHI NAGAR, Brahmarshi Nagar Rd, Brahmarshi Nagar, Muzaffarpur, Brahmpura, Bihar 842001",
+    "hours": {
+      "Monday - Friday": "9:00 AM - 10:00 PM",
+      "Saturday - Sunday": "10:00 AM - 10:00 PM"
+    },
+    "description": "Experience authentic home-style cooking with fresh ingredients and traditional recipes. Order now for doorstep delivery!",
+    "socialMedia": {
+      "facebook": "https://www.facebook.com/people/Camellia-Cloud-Kitchen/pfbid0BbftZWYNcTvCXPgqg8zkuHf3aPAs1kWk45NdhqtZLFCBb4pVyhf5rDppLSy6kFnwl/?rdid=tpPQVeVhF3TT91oH&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1AP47xySDL%2F",
+      "instagram": "https://www.instagram.com/camelliacloudkitchen"
+    }
+  },
+  "promotions": [],
+  "pricing": {
+    "taxIncluded": true,
+    "currency": "INR",
+    "minimumOrderValue": 200,
+    "currencySymbol": "₹"
+  },
+  "delivery": {
+    "chargesEnabled": false,
+    "homeDelivery": {
+      "enabled": true,
+      "charge": 40,
+      "freeAbove": 500,
+      "estimatedTime": "30-45 minutes",
+      "areas": [
+        "Muzaffarpur Locality",
+        "Brahmarshi Nagar",
+        "Gandhi Nagar",
+        "Kanti",
+        "Saraiya",
+        "Bettiah Road"
+      ]
+    },
+    "trainDelivery": {
+      "enabled": true,
+      "charge": 50,
+      "freeAbove": 600,
+      "estimatedTime": "45-60 minutes",
+      "note": "Platform delivery fee included. Available at major stations.",
+      "stations": [
+        "Muzaffarpur Jn."
+      ]
+    }
+  },
+  "platforms": {
+    "zomato": {
+      "enabled": true,
+      "url": "https://www.zomato.com/muzaffarpur/camellia-cloud-kitchen-3-muzaffarpur-locality-muzaffarpur-city/order",
+      "name": "Zomato",
+      "icon": "/zomato.png"
+    },
+    "swiggy": {
+      "enabled": true,
+      "url": "https://www.swiggy.com/city/muzaffarpur/camellia-cloud-kitchen-muz-muzaffarpur-city-rest1191006",
+      "name": "Swiggy",
+      "icon": "/swiggy.jpeg"
+    },
+    "railRestro": {
+      "enabled": true,
+      "url": "https://www.railrestro.com/orders/menu/3313",
+      "name": "RailRestro",
+      "icon": "/railrestro.jpeg"
+    }
+  },
+  "polling": {
+    "menuInterval": 30,
+    "configInterval": 15,
+    "enabled": true,
+    "retryAttempts": 3,
+    "retryDelay": 5000
+  },
+  "features": {
+    "showShopStatus": true,
+    "prefetchEnabled": true,
+    "pwaEnabled": true,
+    "offlineMode": false,
+    "darkMode": false,
+    "multiLanguage": false,
+    "guestCheckout": true,
+    "orderHistory": true,
+    "loyaltyProgram": false,
+    "promoCodeEnabled": false
+  },
+  "pdf": {
+    "enabled": false,
+    "password": "camellia2024",
+    "includeInWhatsApp": false,
+    "fallbackToPlainText": true
+  },
+  "ui": {
+    "theme": {
+      "colors": {
+        "primary": "#ef4444",
+        "secondary": "#10b981",
+        "accent": "#3b82f6",
+        "background": "#ffffff",
+        "text": "#1f2937"
+      },
+      "fonts": {
+        "display": "Poppins",
+        "heading": "Poppins",
+        "body": "Inter",
+        "mono": "JetBrains Mono"
+      },
+      "borderRadius": {
+        "small": "0.5rem",
+        "medium": "1rem",
+        "large": "2rem",
+        "card": "1.5rem"
+      }
+    },
+    "mobileNav": {
+      "position": "top",
+      "items": ["home", "menu", "cart", "tiffin"]
+    },
+    "animations": {
+      "enabled": true,
+      "speed": "normal",
+      "reducedMotion": true
+    },
+    "images": {
+      "quality": 85,
+      "lazy": true,
+      "zoom": true,
+      "placeholder": "blur"
+    },
+    "itemsPerPage": 12,
+    "showPopularSection": true,
+    "showCategoryIcons": true,
+    "enableImageZoom": true,
+    "showRatings": false,
+    "animationsEnabled": true
+  },
+  "notifications": {
+    "orderConfirmation": {
+      "enabled": true,
+      "message": "Thank you for your order! We'll confirm via WhatsApp shortly."
+    },
+    "orderUpdate": {
+      "enabled": false,
+      "method": "whatsapp"
+    },
+    "promotions": {
+      "enabled": false,
+      "frequency": "weekly"
+    }
+  },
+  "seo": {
+    "title": "CAMELLIA - CLOUD KITCHEN AND TIFFIN SERVICES",
+    "description": "Order delicious home-style meals online. Fresh ingredients, authentic recipes, fast delivery. Available on Zomato, Swiggy, and direct WhatsApp ordering.",
+    "keywords": [
+      "food delivery",
+      "home cooked meals",
+      "indian cuisine",
+      "online food order",
+      "tiffin service",
+      "cloud kitchen"
+    ],
+    "author": "CAMELLIA",
+    "ogImage": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1200"
+  },
+  "analytics": {
+    "enabled": false,
+    "googleAnalyticsId": "",
+    "plausibleDomain": "",
+    "trackingEnabled": false
+  },
+  "legal": {
+    "termsUrl": "",
+    "privacyUrl": "",
+    "refundPolicy": "No refunds after order confirmation. Contact us for issues.",
+    "deliveryPolicy": "Delivery within specified time. Delays possible during peak hours."
+  },
+  "filters": {
+    "categories": [
+      { "value": "veg", "label": "Veg", "description": "Vegetarian dishes" },
+      { "value": "nonveg", "label": "Non-Veg", "description": "Non-vegetarian dishes" },
+      { "value": "mains", "label": "Mains", "description": "Main course items" },
+      { "value": "bestseller", "label": "Bestseller", "description": "Most popular items" },
+      { "value": "combos", "label": "Combos", "description": "Combination meals" },
+      { "value": "rice", "label": "Rice", "description": "Rice dishes" },
+      { "value": "breads", "label": "Breads", "description": "Bread items" }
+    ],
+    "dietaryTags": [
+      { "value": "mild", "label": "Mild", "description": "Mild spice level" },
+      { "value": "spicy", "label": "Spicy", "description": "Spicy flavor" },
+      { "value": "bland", "label": "Bland", "description": "No or minimal spices" }
+    ]
+  },
+  "home": {
+    "enabled": true,
+    "hero": {
+      "layout": "full-height",
+      "image": "",
+      "imageMobile": "",
+      "title": "Authentic Indian Flavors",
+      "subtitle": "Crafted for the Soul",
+      "tagline": "Experience the nostalgia of home-cooked meals delivered fresh to your doorstep",
+      "cta": {
+        "primary": { "text": "Order Now", "link": "/menu" },
+        "secondary": { "text": "View Tiffin Plans", "link": "/tiffin" }
+      }
+    },
+    "categories": {
+      "enabled": true,
+      "layout": "2x2",
+      "items": []
+    },
+    "popular": {
+      "enabled": true,
+      "title": "Popular Dishes",
+      "subtitle": "Customer favorites",
+      "limit": 8,
+      "layout": "carousel",
+      "showAll": true
+    },
+    "features": {
+      "enabled": true,
+      "title": "Why Choose Us",
+      "items": []
+    },
+    "platforms": {
+      "enabled": true,
+      "title": "Order Through Your Favorite Platform",
+      "layout": "grid",
+      "showWhatsApp": true
+    },
+    "cta": {
+      "enabled": true,
+      "title": "Ready to Order?",
+      "subtitle": "Get fresh meals delivered to your doorstep",
+      "buttonText": "Browse Menu",
+      "backgroundImage": ""
+    }
+  },
+  "menu": {
+    "layout": {
+      "desktop": "grid",
+      "tablet": "grid",
+      "mobile": "list",
+      "gridColumns": {
+        "desktop": 4,
+        "tablet": 2,
+        "mobile": 1
+      }
+    },
+    "cardStyle": "standard",
+    "filterLayout": {
+      "desktop": "sidebar",
+      "mobile": "bottom-sheet"
+    },
+    "itemsPerPage": {
+      "desktop": 12,
+      "tablet": 8,
+      "mobile": 6
+    },
+    "showFilters": true,
+    "showSearch": true,
+    "showSorting": true,
+    "emptyState": {
+      "image": "",
+      "title": "No items found",
+      "subtitle": "Try adjusting your filters"
+    }
+  },
+  "cart": {
+    "layout": {
+      "desktop": "3-column",
+      "mobile": "sticky-summary"
+    },
+    "enableGuestCheckout": true,
+    "requiredFields": ["name", "phone", "address"],
+    "showDeliveryEstimate": true,
+    "emptyState": {
+      "image": "",
+      "title": "Your cart is empty",
+      "subtitle": "Add items to get started",
+      "ctaText": "Browse Menu"
+    }
+  },
+  "sections": {
+    "popularTitle": "Popular Dishes",
+    "cartItemsLabel": "Your Items",
+    "deliveryLabel": "Delivery Details",
+    "orderSummaryLabel": "Order Summary"
+  },
+  "pages": {
+    "home": true,
+    "menu": true,
+    "cart": true,
+    "tiffin": true,
+    "about": false,
+    "contact": false,
+    "blog": false
+  },
+  "tiffin": {
+    "enabled": true,
+    "title": "Monthly Tiffin Service",
+    "subtitle": "Fresh, homemade meals delivered daily",
+    "description": "Enjoy delicious, home-style meals delivered to your doorstep every day. Choose from our flexible tiffin plans that suit your needs.",
+    "phoneNumbers": [9006788753, 9310398509, 7480910394],
+    "plans": [
+      {
+        "id": "gold-plan",
+        "name": "Gold Plan",
+        "description": "Lunch and Dinner",
+        "duration": "30 Days (60 Meals)",
+        "price": 5000,
+        "deliveryCharge": 250,
+        "trialPrice": 140,
+        "trialDelivery": 20,
+        "features": [
+          "Basmati Rice",
+          "2 Tawa Roti",
+          "Dal Fry",
+          "Seasonal Sabji",
+          "Paneer/Rajma/Chicken/Egg (once a week)",
+          "Delivered in stainless steel tiffin"
+        ],
+        "popular": false,
+        "timings": [
+          { "tag": "Lunch", "time": "09:00 AM - 01:00 PM", "color": "orange" },
+          { "tag": "Dinner", "time": "07:00 PM - 09:00 PM", "color": "indigo" }
+        ]
+      },
+      {
+        "id": "platinum-plan",
+        "name": "Platinum Plan",
+        "description": "Premium Lunch and Dinner",
+        "duration": "30 Days (60 Meals)",
+        "price": 7000,
+        "deliveryCharge": 250,
+        "trialPrice": 200,
+        "trialDelivery": 20,
+        "features": [
+          "India Gate Basmati Rice",
+          "2 Tawa Roti",
+          "Dal Fry",
+          "Paneer/Rajma/Mushroom/ Chicken/Egg/Broccoli",
+          "Seasonal Sabji, Nutrela",
+          "Sweet (Balusahi)/Salad",
+          "Delivered in hot case"
+        ],
+        "popular": true,
+        "timings": [
+          { "tag": "Lunch", "time": "09:00 AM - 01:00 PM", "color": "orange" },
+          { "tag": "Dinner", "time": "07:00 PM - 09:00 PM", "color": "indigo" }
+        ]
+      },
+      {
+        "id": "titanium-plan",
+        "name": "Titanium Plan",
+        "description": "Fully Customizable Menu",
+        "duration": "30 Days",
+        "price": 15000,
+        "deliveryCharge": 0,
+        "features": [
+          "Choose any dish from Indian cuisine",
+          "4 hours advance notice required",
+          "Delivered in hot case",
+          "Single person serving",
+          "Complete customization",
+          "Premium service"
+        ],
+        "popular": false,
+        "timings": [
+          { "tag": "Available", "time": "08:00 AM - 06:00 PM", "color": "purple" }
+        ]
+      }
+    ],
+    "deliveryNote": "Delivery charges may apply based on location",
+    "contactMessage": "Contact us to customize your tiffin plan or try our food",
+    "terms": [
+      "Rate applicable only for 100% advance payment",
+      "Food will not be counted if informed 4 hours in advance",
+      "Missed meals without notice will be counted"
+    ]
+  }
+}

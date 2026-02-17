@@ -1,0 +1,103 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "pnpm build",
+  "installCommand": "pnpm install",
+  "framework": "vite",
+  "outputDirectory": "dist",
+  "public": false,
+  "rewrites": [
+    {
+      "source": "/:path((?!@)(?!api/)(?!.*\\.).*)",
+      "destination": "/index.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "X-XSS-Protection",
+          "value": "1; mode=block"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "geolocation=(), microphone=(), camera=()"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https://drive.google.com https://lh3.googleusercontent.com https://www.transparenttextures.com https://images.unsplash.com; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self' https://docs.google.com https://drive.google.com https://*.supabase.co; frame-ancestors 'none'; base-uri 'self'; form-action 'self' https://wa.me;"
+        }
+      ]
+    },
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/:path*\\.(js|css|png|jpg|jpeg|gif|ico|svg|webp|woff|woff2|ttf|otf|eot)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/index.html",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/home",
+      "destination": "/",
+      "permanent": true
+    }
+  ],
+  "trailingSlash": false,
+  "cleanUrls": true,
+  "env": {
+    "VITE_APP_SECRET": "xpq0ljy1nimwfu5e826vsg7to9kbh3cd",
+    "GOOGLE_DRIVE_CONFIG_URL": "https://drive.google.com/uc?export=download&id=1wB6cQ__rIoZJ5NWqd-Ola2v5cY2PyqTm",
+    "GOOGLE_SHEETS_MENU_URL": "https://docs.google.com/spreadsheets/d/1c_Ib5wFMb3-lgwmWMCMwPEDDnhzqyStezUpl083NOPY/export?format=csv&gid=477284021",
+    "BLOB_READ_WRITE_TOKEN": "vercel_blob_rw_nccq73opopImg7wT_o5pPdAB2WdHHdfrYEZG4Zya7yTWu3S",
+    "VITE_SUPABASE_URL": "https://psavrmfknrgfntxeschv.supabase.co",
+    "VITE_SUPABASE_ANON_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InBzYXZybWZrbnJnZm50eGVzY2h2Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjgxNDM0MjMsImV4cCI6MjA4MzcxOTQyM30.oo4NFSBAFMNKvmp9RNG9x6VeQPKplfA1k35BUH2R25Q",
+    "NEXT_PUBLIC_SUPABASE_URL": "https://psavrmfknrgfntxeschv.supabase.co",
+    "NEXT_PUBLIC_SUPABASE_ANON_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InBzYXZybWZrbnJnZm50eGVzY2h2Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjgxNDM0MjMsImV4cCI6MjA4MzcxOTQyM30.oo4NFSBAFMNKvmp9RNG9x6VeQPKplfA1k35BUH2R25Q"
+  },
+  "build": {
+    "env": {
+      "VITE_APP_SECRET": "xpq0ljy1nimwfu5e826vsg7to9kbh3cd",
+      "GOOGLE_DRIVE_CONFIG_URL": "https://drive.google.com/uc?export=download&id=1wB6cQ__rIoZJ5NWqd-Ola2v5cY2PyqTm",
+      "GOOGLE_SHEETS_MENU_URL": "https://docs.google.com/spreadsheets/d/1c_Ib5wFMb3-lgwmWMCMwPEDDnhzqyStezUpl083NOPY/export?format=csv&gid=477284021",
+      "BLOB_READ_WRITE_TOKEN": "vercel_blob_rw_nccq73opopImg7wT_o5pPdAB2WdHHdfrYEZG4Zya7yTWu3S",
+      "VITE_SUPABASE_URL": "https://psavrmfknrgfntxeschv.supabase.co",
+      "VITE_SUPABASE_ANON_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InBzYXZybWZrbnJnZm50eGVzY2h2Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjgxNDM0MjMsImV4cCI6MjA4MzcxOTQyM30.oo4NFSBAFMNKvmp9RNG9x6VeQPKplfA1k35BUH2R25Q",
+      "NEXT_PUBLIC_SUPABASE_URL": "https://psavrmfknrgfntxeschv.supabase.co",
+      "NEXT_PUBLIC_SUPABASE_ANON_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InBzYXZybWZrbnJnZm50eGVzY2h2Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjgxNDM0MjMsImV4cCI6MjA4MzcxOTQyM30.oo4NFSBAFMNKvmp9RNG9x6VeQPKplfA1k35BUH2R25Q"
+    }
+  }
+}

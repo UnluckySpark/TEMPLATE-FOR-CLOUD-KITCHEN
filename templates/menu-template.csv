@@ -1,0 +1,27 @@
+name,description,price,categories,dietaryTags,imageUrl,popular,available
+Paneer Tikka,Cottage cheese marinated in tandoori spices and grilled to perfection,170,"veg,starters,bestseller","jain,spicy",https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=400,TRUE,TRUE
+Dal Makhani,Creamy black lentils slow-cooked with butter and aromatic spices,180,"veg,mains,bestseller","",https://images.unsplash.com/photo-1546833998-877b37c2e5c6?w=400,TRUE,TRUE
+Chicken Biryani,Aromatic basmati rice layered with tender chicken and exotic spices,250,"nonveg,mains,bestseller","spicy",https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=400,TRUE,TRUE
+Gulab Jamun,Sweet milk-solid balls soaked in rose-flavored sugar syrup,80,"veg,desserts","",https://images.unsplash.com/photo-1589301760014-d929f3979dbc?w=400,FALSE,TRUE
+Veg Manchurian,Crispy vegetable balls tossed in spicy Indo-Chinese sauce,140,"veg,starters","spicy",https://images.unsplash.com/photo-1626804475297-41608ea09aeb?w=400,FALSE,TRUE
+Butter Chicken,Tender chicken in rich tomato-based creamy gravy,280,"nonveg,mains,bestseller","mild",https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=400,TRUE,TRUE
+Garlic Naan,Fluffy leavened bread topped with fresh garlic and butter,50,"veg,breads","",https://images.unsplash.com/photo-1600628421060-939639517883?w=400,TRUE,TRUE
+Tandoori Roti,Whole wheat flatbread baked in traditional clay oven,30,"veg,breads","vegan",https://images.unsplash.com/photo-1617093727343-374698b1b08d?w=400,FALSE,TRUE
+Jeera Rice,Fragrant basmati rice tempered with cumin seeds,120,"veg,rice","jain,vegan",https://images.unsplash.com/photo-1596797038530-2c107229654b?w=400,FALSE,TRUE
+Veg Biryani,Aromatic rice layered with mixed vegetables and spices,200,"veg,mains,bestseller","jain,spicy",https://images.unsplash.com/photo-1642821373181-696a54913e93?w=400,TRUE,TRUE
+Chicken Tikka,Boneless chicken marinated in yogurt and spices grilled perfectly,220,"nonveg,starters,bestseller","spicy",https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=400,TRUE,TRUE
+Paneer Butter Masala,Cottage cheese cubes in rich tomato and butter gravy,190,"veg,mains,bestseller","jain,mild",https://images.unsplash.com/photo-1631452180539-96aca7d48617?w=400,TRUE,TRUE
+Raita,Refreshing yogurt dip with cucumber and spices,60,"veg,sides","",https://images.unsplash.com/photo-1626158803225-1f6c66d55e6b?w=400,FALSE,TRUE
+Masala Dosa,Crispy rice crepe filled with spiced potato masala,130,"veg,mains","vegan,spicy",https://images.unsplash.com/photo-1630383249896-424e482df921?w=400,FALSE,TRUE
+Chole Bhature,Spicy chickpea curry served with fluffy fried bread,160,"veg,mains","spicy",https://images.unsplash.com/photo-1626132647523-66f5bf380027?w=400,FALSE,TRUE
+Fish Curry,Fresh fish cooked in coconut-based spicy curry,300,"nonveg,mains","spicy",https://images.unsplash.com/photo-1626074353765-517a681e40be?w=400,FALSE,TRUE
+Mango Lassi,Sweet yogurt drink blended with fresh mango pulp,70,"veg,beverages","",https://images.unsplash.com/photo-1623065422902-30a2d299bbe4?w=400,TRUE,TRUE
+Masala Chai,Spiced Indian tea brewed with milk and aromatic spices,30,"veg,beverages","",https://images.unsplash.com/photo-1597318130878-d6180e6e2f6d?w=400,FALSE,TRUE
+Palak Paneer,Cottage cheese cubes in creamy spinach gravy,185,"veg,mains","jain,mild",https://images.unsplash.com/photo-1631452180589-f62d5c8b6e1c?w=400,FALSE,TRUE
+Chicken Fried Rice,Stir-fried rice with chicken and vegetables in soy sauce,180,"nonveg,rice","",https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=400,FALSE,TRUE
+Aloo Paratha,Whole wheat flatbread stuffed with spiced potato filling,90,"veg,breads","jain",https://images.unsplash.com/photo-1631554820249-c1bb0d6bf83b?w=400,FALSE,TRUE
+Mutton Rogan Josh,Tender mutton cooked in aromatic Kashmiri-style gravy,320,"nonveg,mains","spicy",https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=400,FALSE,TRUE
+Veg Combo,Dal Makhani + Paneer + 2 Naan + Rice + Raita,350,"veg,combos,bestseller","jain",https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=400,TRUE,TRUE
+Non-Veg Combo,Butter Chicken + 2 Naan + Rice + Raita + Gulab Jamun,450,"nonveg,combos,bestseller","",https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=400,TRUE,TRUE
+Kulfi Falooda,Traditional Indian ice cream with vermicelli and rose syrup,110,"veg,desserts","",https://images.unsplash.com/photo-1588195538326-c5acd4880c65?w=400,FALSE,TRUE
+Veg Spring Rolls,Crispy rolls filled with mixed vegetables and served with sauce,130,"veg,starters","vegan",https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?w=400,FALSE,TRUE
